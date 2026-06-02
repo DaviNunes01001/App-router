@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-export default function Perfil() {
+export default function Conta() {
   return (
     <View style={styles.container}>
       <Text style={styles.tittle}>Conta</Text>

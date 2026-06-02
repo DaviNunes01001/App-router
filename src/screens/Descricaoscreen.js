@@ -169,7 +169,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: 12,
     maxWidth: 200,
-    marginLeft: 630,
+    alignSelf: "center"
   },
   buttonText: {
     color: "#FFF",
@@ -183,7 +183,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     maxWidth: 200,
-    marginLeft: 630,
+    alignSelf: "center",
   },
   favoriteText: {
     color: "#ffffff",
